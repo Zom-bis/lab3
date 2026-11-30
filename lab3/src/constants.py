@@ -1,0 +1,6 @@
+"""Константы проекта."""
+
+OLD_FORMAT_VERSION = 1
+FORMAT_VERSION = 2
+MIN_YEAR = 1
+MAX_YEAR = 9999
